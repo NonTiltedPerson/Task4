@@ -2,13 +2,8 @@
 
 class Bin;
 
-<<<<<<< HEAD
-class Hex {
-
-=======
 class Hex
 {
->>>>>>> 6563b6052ee86144ec8217bc788b1fdd09f7bb6a
 private:
     unsigned char *hex;
     int size;
