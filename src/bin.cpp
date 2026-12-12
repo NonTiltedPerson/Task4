@@ -44,7 +44,7 @@ Hex Bin::operator~() const
     for (int i = 0; i < hexSize; ++i)
         result.hex[i] = 0;
 
-    int bitPos = size - 1;
+    int bitPos = size - 1; // начинаем с младшего бита
 
     for (int h = hexSize - 1; h >= 0; --h)
     {

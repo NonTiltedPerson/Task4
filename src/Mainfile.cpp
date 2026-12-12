@@ -3,7 +3,7 @@
 
 int main()
 {
-    unsigned char b[] = {1, 0, 1, 0};
+    unsigned char b[] = {1, 0, 1, 0, 1, 0, 0, 1};
 
     Bin bin(b, sizeof(b) / sizeof(*b));
     std::cout << "Binary: ";
@@ -12,14 +12,6 @@ int main()
     Hex hex = ~bin;
     std::cout << "Hex: ";
     hex.print();
-
-    Bin binCopy = bin;
-    std::cout << "Copy binary: ";
-    binCopy.print();
-
-    Hex hexCopy = hex;
-    std::cout << "Copy hex: ";
-    hexCopy.print();
 
     return 0;
 }

@@ -1,4 +1,9 @@
+<<<<<<< HEAD
 #pragma once
+=======
+#ifndef BIN_H
+#define BIN_H
+>>>>>>> 6563b6052ee86144ec8217bc788b1fdd09f7bb6a
 
 #include "hex.h"
 
@@ -16,3 +21,8 @@ public:
     Hex operator~() const;
     void print() const;
 };
+<<<<<<< HEAD
+=======
+
+#endif
+>>>>>>> 6563b6052ee86144ec8217bc788b1fdd09f7bb6a
